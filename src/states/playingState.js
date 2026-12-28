@@ -17,6 +17,7 @@ export class PlayingState extends BaseState {
     session.playTime += dt;
     session.tickCount += 1;
     session.phaseAngle += dt * config.game.baseOrbitSpeed;
+    this.engine.scene.update(dt);
   }
 
   render(ctx, view) {

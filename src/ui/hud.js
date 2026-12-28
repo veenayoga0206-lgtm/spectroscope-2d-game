@@ -111,12 +111,13 @@ export class HudController {
     }
 
     this.overlayPanelEl.hidden = false;
+    this.overlayPanelEl.dataset.state = state;
 
     if (state === GAME_STATES.MENU) {
       this.overlayTitleEl.textContent = 'Kaleido Spectroscope';
-      this.overlayHintEl.textContent = 'Phase 2 · Engine, fixed-timestep loop & state machine ready.';
+      this.overlayHintEl.textContent = 'Enter the rose-window nave.';
       this.actionsEl.innerHTML =
-        '<button type="button" class="btn btn--primary" data-action="start">Start (Enter)</button>';
+        '<button type="button" class="btn btn--primary" data-action="start">Enter (Enter)</button>';
     } else if (state === GAME_STATES.PAUSED) {
       this.overlayTitleEl.textContent = 'Paused';
       this.overlayHintEl.textContent = 'Simulation frozen. Press P or Esc to resume.';

@@ -98,6 +98,17 @@ body {
   pointer-events: none;
 }
 
+.overlay[data-state="menu"] {
+  align-items: end;
+  padding-bottom: clamp(24px, 7vh, 64px);
+}
+
+.overlay[data-state="menu"] .overlay__card {
+  padding: 18px 26px;
+  background: rgba(12, 14, 26, 0.72);
+  border-color: rgba(218, 178, 102, 0.34);
+}
+
 .overlay__card {
   pointer-events: auto;
   min-width: min(360px, calc(100vw - 32px));

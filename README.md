@@ -33,7 +33,10 @@ HTML5 Canvas and JavaScript game project built with native ES modules (no bundle
     │   ├── pausedState.js   # Paused state (renders frozen frame + overlay)
     │   └── gameOverState.js # End-of-run summary state
     ├── renderer/
-    │   └── scene.js         # Canvas renderer driven by symmetry config & state mode
+    │   ├── atmosphere.js    # Cathedral vault backdrop, gothic ribs, light beams & dust motes
+    │   ├── roseWindow.js    # Offscreen-cached stained-glass rose window with live shimmer
+    │   ├── scene.js         # Layer compositor orchestrating the full environment
+    │   └── walkway.js       # Perspective stone walkway, brass trim, piers & floor caustics
     ├── ui/
     │   └── hud.js           # DOM HUD, throttled metrics, and state action buttons
     ├── audio/               # Placeholder for future audio/spectrum input modules
