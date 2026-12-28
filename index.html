@@ -10,10 +10,28 @@
 <body>
   <div id="app">
     <canvas id="stage" aria-label="Kaleido Spectroscope canvas"></canvas>
+
     <header class="hud" aria-live="polite">
-      <h1 class="hud__title">Kaleido Spectroscope</h1>
-      <p class="hud__status" id="status">Phase 1 · Initializing…</p>
+      <div class="hud__row">
+        <h1 class="hud__title">Kaleido Spectroscope</h1>
+        <span class="badge" id="state-badge">Booting</span>
+      </div>
+      <p class="hud__status" id="status">Initializing engine…</p>
+      <p class="hud__stats" id="session-stats"></p>
     </header>
+
+    <div class="hud-controls" id="hud-controls" hidden>
+      <button type="button" class="btn btn--compact" data-action="pause">Pause (P)</button>
+      <button type="button" class="btn btn--compact" data-action="end">End Run (G)</button>
+    </div>
+
+    <section class="overlay" id="state-overlay" hidden aria-live="assertive">
+      <div class="overlay__card">
+        <h2 class="overlay__title" id="overlay-title">Kaleido Spectroscope</h2>
+        <p class="overlay__hint" id="overlay-hint"></p>
+        <div class="overlay__actions" id="overlay-actions"></div>
+      </div>
+    </section>
   </div>
 
   <script type="module" src="src/main.js"></script>
