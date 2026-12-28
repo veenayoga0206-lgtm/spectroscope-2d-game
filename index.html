@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaleido Spectroscope</title>
+  <link rel="stylesheet" href="styles/reset.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="stage" aria-label="Kaleido Spectroscope canvas"></canvas>
+    <header class="hud" aria-live="polite">
+      <h1 class="hud__title">Kaleido Spectroscope</h1>
+      <p class="hud__status" id="status">Phase 1 · Initializing…</p>
+    </header>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
